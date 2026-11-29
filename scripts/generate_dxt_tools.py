@@ -25,6 +25,7 @@ from garmin_mcp import (
     gear_management,
     health_wellness,
     nutrition,
+    routing,
     training,
     user_profile,
     weight_management,
@@ -50,6 +51,7 @@ MODULES = [
     nutrition,
     workout_builders,
     courses,
+    routing,
     activity_analysis,
     calendar_events,
 ]
