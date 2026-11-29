@@ -139,6 +139,9 @@ ACTIVITIES_TOOLS = CORE_TOOLS | frozenset(
         "get_course_details",
         "get_courses",
         "upload_course",
+        # routing: plan courses on real roads and trails for upload_course
+        "plan_route",
+        "snap_shape",
     }
 )
 

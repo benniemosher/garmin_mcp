@@ -592,6 +592,10 @@
       "description": "Quick-add a food entry with macro values to the nutrition log"
     },
     {
+      "name": "plan_route",
+      "description": "Plan a run or ride on real roads and trails and save it as GPX for upload_course."
+    },
+    {
       "name": "push_workout_to_device",
       "description": "Send a workout from the workout library to a Garmin device"
     },
@@ -666,6 +670,10 @@
     {
       "name": "set_perceived_effort",
       "description": "Set the perceived effort (RPE) for an activity."
+    },
+    {
+      "name": "snap_shape",
+      "description": "Snap a rough drawn shape (GPS art: star, tree, heart) onto real streets and paths."
     },
     {
       "name": "unschedule_workout",
