@@ -14,8 +14,8 @@ dependencies = [
     "requests==2.33.0",
     # mcp 2.x renamed mcp.server.fastmcp -> mcp.server.mcpserver (FastMCP ->
     # MCPServer). Cap until the server is ported to the new API.
-    "mcp>=1.28.1,<2",
-    "fitparse>=1.2.0",
+    "mcp==1.28.1",
+    "fitparse==1.2.0",
 ]
 
 [project.scripts]
@@ -27,9 +27,9 @@ packages = ["src/garmin_mcp"]
 
 [tool.uv]
 dev-dependencies = [
-    "pytest>=9.0.2",
-    "pytest-asyncio>=0.25.2",
-    "pytest-mock>=3.14.0",
-    "pytest-timeout>=2.3.1",
+    "pytest==9.0.3",
+    "pytest-asyncio==1.3.0",
+    "pytest-mock==3.15.1",
+    "pytest-timeout==2.4.0",
 ]
 
